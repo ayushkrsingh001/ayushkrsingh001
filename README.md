@@ -7,7 +7,7 @@
 ---
 
 ### 🌐 About Me  
-⚡ 1st-year CSE student at **Parul University**  
+⚡ 2nd-year CSE student at **Parul University**  
 🌱 Learning **HTML, CSS & JavaScript**  
 🔥 Building **Campus OLX** – Student marketplace  
 🚀 Exploring Git, GitHub & Frontend  
