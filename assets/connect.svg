@@ -3,38 +3,38 @@
   <defs>
     
     <linearGradient id="connect-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b16"/>
-      <stop offset="55%" stop-color="#0a1124"/>
-      <stop offset="100%" stop-color="#070b16"/>
+      <stop offset="0%" stop-color="#080c14"/>
+      <stop offset="55%" stop-color="#0d1422"/>
+      <stop offset="100%" stop-color="#080c14"/>
     </linearGradient>
     <linearGradient id="connect-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#247bff" stop-opacity="0.72"/>
-      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#ff354f" stop-opacity="0.72"/>
+      <stop offset="0%" stop-color="#7ca6dc" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#28354c" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#dfc094" stop-opacity="0.62"/>
     </linearGradient>
     <linearGradient id="connect-card-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#247bff" stop-opacity="0.45"/>
+      <stop offset="0%" stop-color="#7ca6dc" stop-opacity="0.42"/>
       <stop offset="50%" stop-color="#334155" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#ff354f" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#dfc094" stop-opacity="0.42"/>
     </linearGradient>
-    <radialGradient id="connect-glow-blue" cx="20%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="#247bff" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#247bff" stop-opacity="0"/>
+    <radialGradient id="connect-glow-blue" cx="18%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#7ca6dc" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#7ca6dc" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="connect-glow-crimson" cx="85%" cy="85%" r="50%">
-      <stop offset="0%" stop-color="#ff354f" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#ff354f" stop-opacity="0"/>
+    <radialGradient id="connect-glow-crimson" cx="85%" cy="85%" r="52%">
+      <stop offset="0%" stop-color="#dfc094" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#dfc094" stop-opacity="0"/>
     </radialGradient>
     <pattern id="connect-dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.05" fill="#94a3b8" fill-opacity="0.14"/>
+      <circle cx="2" cy="2" r="1.0" fill="#94a3b8" fill-opacity="0.11"/>
     </pattern>
     <clipPath id="connect-canvas-clip">
       <rect x="1" y="1" width="898" height="428" rx="24"/>
     </clipPath>
     <radialGradient id="connect-char-glow" cx="50%" cy="55%" r="50%">
-      <stop offset="0%" stop-color="#247bff" stop-opacity="0.30"/>
-      <stop offset="65%" stop-color="#ff354f" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#070b16" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#7ca6dc" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#dfc094" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#080c14" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="connect-char-clip">
       <rect x="2" y="2" width="372" height="426" rx="22"/>
@@ -104,7 +104,7 @@
 
   <!-- Header -->
   <g class="connect-enter-1">
-    <text x="380" y="48" fill="#ff354f" font-size="13" letter-spacing="1.4" class="connect-mono-b">04 // CONNECT</text>
+    <text x="380" y="48" fill="#dfc094" font-size="13" letter-spacing="1.4" class="connect-mono-b">04 // CONNECT</text>
     <text x="380" y="80" fill="#f8fafc" font-size="30" letter-spacing="-0.6" class="connect-display">Explore &amp; Connect</text>
   </g>
 
@@ -117,8 +117,8 @@
   <!-- Right: Generously spaced verified link cards -->
   
   <g class="connect-enter-1">
-    <rect x="380" y="96" width="474" height="66" rx="16" fill="#0d1528" fill-opacity="0.94" stroke="url(#connect-card-border)" stroke-width="1.3"/>
-    <rect x="394" y="109" width="40" height="40" rx="11" fill="#070b16" stroke="#247bff" stroke-opacity="0.55" stroke-width="1.1"/>
+    <rect x="380" y="96" width="474" height="66" rx="16" fill="#0f1625" fill-opacity="0.94" stroke="url(#connect-card-border)" stroke-width="1.3"/>
+    <rect x="394" y="109" width="40" height="40" rx="11" fill="#080c14" stroke="#7ca6dc" stroke-opacity="0.55" stroke-width="1.1"/>
     <g transform="translate(404, 119) scale(0.833)">
       <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#f8fafc"/>
     </g>
@@ -126,7 +126,7 @@
     <text x="448" y="144" fill="#94a3b8" font-size="13" class="connect-mono">@ayushkrsingh001 · 23 public repos</text>
     <!-- Nudging arrow -->
     <g transform="translate(0, 0)">
-      <circle cx="820" cy="129" r="15" fill="#247bff" fill-opacity="0.16" stroke="#247bff" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="820" cy="129" r="15" fill="#7ca6dc" fill-opacity="0.16" stroke="#7ca6dc" stroke-opacity="0.5" stroke-width="1"/>
       <path d="M814 129h11m-4-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <animateTransform attributeName="transform" type="translate" begin="0s" dur="2.8s" repeatCount="indefinite"
         keyTimes="0; 0.10; 0.28; 0.46; 1"
@@ -135,8 +135,8 @@
     </g>
   </g>
   <g class="connect-enter-2">
-    <rect x="380" y="174" width="474" height="66" rx="16" fill="#0d1528" fill-opacity="0.94" stroke="url(#connect-card-border)" stroke-width="1.3"/>
-    <rect x="394" y="187" width="40" height="40" rx="11" fill="#070b16" stroke="#ff354f" stroke-opacity="0.55" stroke-width="1.1"/>
+    <rect x="380" y="174" width="474" height="66" rx="16" fill="#0f1625" fill-opacity="0.94" stroke="url(#connect-card-border)" stroke-width="1.3"/>
+    <rect x="394" y="187" width="40" height="40" rx="11" fill="#080c14" stroke="#dfc094" stroke-opacity="0.55" stroke-width="1.1"/>
     <g transform="translate(404, 197) scale(0.833)">
       <path d="m12 1.608 12 20.784H0Z" fill="#f8fafc"/>
     </g>
@@ -144,7 +144,7 @@
     <text x="448" y="222" fill="#94a3b8" font-size="13" class="connect-mono">Deployed web application on Vercel</text>
     <!-- Nudging arrow -->
     <g transform="translate(0, 0)">
-      <circle cx="820" cy="207" r="15" fill="#ff354f" fill-opacity="0.16" stroke="#ff354f" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="820" cy="207" r="15" fill="#dfc094" fill-opacity="0.16" stroke="#dfc094" stroke-opacity="0.5" stroke-width="1"/>
       <path d="M814 207h11m-4-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <animateTransform attributeName="transform" type="translate" begin="0s" dur="2.8s" repeatCount="indefinite"
         keyTimes="0; 0.17; 0.36; 0.54; 1"
@@ -153,16 +153,16 @@
     </g>
   </g>
   <g class="connect-enter-3">
-    <rect x="380" y="252" width="474" height="66" rx="16" fill="#0d1528" fill-opacity="0.94" stroke="url(#connect-card-border)" stroke-width="1.3"/>
-    <rect x="394" y="265" width="40" height="40" rx="11" fill="#070b16" stroke="#247bff" stroke-opacity="0.55" stroke-width="1.1"/>
+    <rect x="380" y="252" width="474" height="66" rx="16" fill="#0f1625" fill-opacity="0.94" stroke="url(#connect-card-border)" stroke-width="1.3"/>
+    <rect x="394" y="265" width="40" height="40" rx="11" fill="#080c14" stroke="#7ca6dc" stroke-opacity="0.55" stroke-width="1.1"/>
     <g transform="translate(404, 275) scale(0.833)">
-      <path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#f97316"/>
+      <path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#dfc094"/>
     </g>
     <text x="448" y="279" fill="#f8fafc" font-size="18" class="connect-display">ALL REPOSITORIES</text>
     <text x="448" y="300" fill="#94a3b8" font-size="13" class="connect-mono">Web, Python, Swift, TypeScript &amp; DSA</text>
     <!-- Nudging arrow -->
     <g transform="translate(0, 0)">
-      <circle cx="820" cy="285" r="15" fill="#247bff" fill-opacity="0.16" stroke="#247bff" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="820" cy="285" r="15" fill="#7ca6dc" fill-opacity="0.16" stroke="#7ca6dc" stroke-opacity="0.5" stroke-width="1"/>
       <path d="M814 285h11m-4-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <animateTransform attributeName="transform" type="translate" begin="0s" dur="2.8s" repeatCount="indefinite"
         keyTimes="0; 0.25; 0.43; 0.61; 1"
@@ -171,16 +171,16 @@
     </g>
   </g>
   <g class="connect-enter-4">
-    <rect x="380" y="330" width="474" height="66" rx="16" fill="#0d1528" fill-opacity="0.94" stroke="url(#connect-card-border)" stroke-width="1.3"/>
-    <rect x="394" y="343" width="40" height="40" rx="11" fill="#070b16" stroke="#ff354f" stroke-opacity="0.55" stroke-width="1.1"/>
+    <rect x="380" y="330" width="474" height="66" rx="16" fill="#0f1625" fill-opacity="0.94" stroke="url(#connect-card-border)" stroke-width="1.3"/>
+    <rect x="394" y="343" width="40" height="40" rx="11" fill="#080c14" stroke="#dfc094" stroke-opacity="0.55" stroke-width="1.1"/>
     <g transform="translate(404, 353) scale(0.833)">
-      <path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#60a5fa"/>
+      <path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#93b8e8"/>
     </g>
     <text x="448" y="357" fill="#f8fafc" font-size="18" class="connect-display">LATEST · VERITASK</text>
     <text x="448" y="378" fill="#94a3b8" font-size="13" class="connect-mono">Python repo · pushed Dec 06, 2026</text>
     <!-- Nudging arrow -->
     <g transform="translate(0, 0)">
-      <circle cx="820" cy="363" r="15" fill="#ff354f" fill-opacity="0.16" stroke="#ff354f" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="820" cy="363" r="15" fill="#dfc094" fill-opacity="0.16" stroke="#dfc094" stroke-opacity="0.5" stroke-width="1"/>
       <path d="M814 363h11m-4-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
       <animateTransform attributeName="transform" type="translate" begin="0s" dur="2.8s" repeatCount="indefinite"
         keyTimes="0; 0.33; 0.51; 0.69; 1"
