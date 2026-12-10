@@ -94,4 +94,5 @@ IN THE FONT SOFTWARE.
 
 ## Portrait Assets
 
-- `id.png` and `right_pointing.png` are currently Gemini-generated RGBA PNG placeholders stored in the repository root and embedded verbatim in `assets/hero.svg`, `assets/id-dashboard.svg`, and `assets/connect.svg` until replaced with your personal photos.
+- `id.png` is your uploaded portrait PNG stored in the repository root and embedded verbatim in `assets/hero.svg` and `assets/id-dashboard.svg`.
+- `right_pointing.png` is currently a Gemini-generated RGBA PNG placeholder stored in the repository root and embedded verbatim in `assets/connect.svg` until replaced with your personal photo.
