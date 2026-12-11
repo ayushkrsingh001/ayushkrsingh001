@@ -62,7 +62,6 @@
   <text x="52" y="38" fill="#94a3b8" font-size="14" letter-spacing="1.2" class="ftr-mono-b">FOLLOW THE BUILD</text>
   <text x="234" y="39" fill="#f8fafc" font-size="21" letter-spacing="-0.4" class="ftr-display">github.com/ayushkrsingh001</text>
 
-  <!-- Nudging arrow -->
   <g transform="translate(0, 0)">
     <circle cx="860" cy="33" r="15" fill="#ffdf2b" fill-opacity="0.16" stroke="#ffdf2b" stroke-opacity="0.65" stroke-width="1"/>
     <path d="M854 33h11m-4-4.5 4.5 4.5-4.5 4.5" fill="none" stroke="#ffdf2b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
